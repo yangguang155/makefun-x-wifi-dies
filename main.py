@@ -1,9 +1,9 @@
 """make.fun entry: "Wi-Fi Dies, One Sentence: The Funny Backup Plan".
 
-The plan relocates the family group chat to the hallway and turns Dad
-into the read receipt -- yelling 'seen!' from the bathroom 40 seconds
-late, then going quiet, typing apparently forever. Two stacked jokes
-in one sentence: the shouted chat, then the eternal typing tag. It
+The plan moves the family group chat to the hallway and makes Dad the
+read receipt -- yelling 'seen!' from the bathroom 40 seconds late,
+then going quiet, typing, apparently, forever. Two jokes stack in one
+sentence: the shouted chat, then the eternal typing tag. It
 won the blind round 10/10 and the mutation round 8/8 against decoys.
 """
 

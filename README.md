@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/yangguang155/makefun-x-wifi-dies/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8/yangguang155/makefun-x-wifi-dies/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 
-When the Wi-Fi dies completely, the family group chat does not die — it moves to the hallway, and Dad becomes the read receipt.
+When the Wi-Fi dies, the family group chat doesn't — it moves to the hallway, and Dad becomes the read receipt.
 
 > When the Wi-Fi dies, our family group chat moves to the hallway: we shout messages door to door, Dad yells 'seen!' from the bathroom 40 seconds late, then goes quiet — typing, apparently, forever.
 
